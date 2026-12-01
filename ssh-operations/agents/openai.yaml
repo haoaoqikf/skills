@@ -1,0 +1,6 @@
+interface:
+  display_name: "SSH 服务器操作"
+  short_description: "复用本机 SSH 配置连接服务器、执行命令、查看日志并传输文件"
+  default_prompt: "使用 $ssh-operations 确认本次指定的主机或本机 SSH 别名，并完成请求的远程操作。"
+policy:
+  allow_implicit_invocation: true

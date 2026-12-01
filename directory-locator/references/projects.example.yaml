@@ -1,0 +1,13 @@
+# Template only. Set the root and replace or remove the sample project before use.
+workspace_root: 'C:/example/workspace'
+projects:
+  - id: sample-project
+    display_name: Sample Project
+    path: 'C:/example/workspace/first-party/sample-project'
+    aliases:
+      - sample
+    purpose: Demonstrate the layout of a project entry.
+    repo: true
+    default_branch: main
+    remote: https://example.invalid/sample/sample-project.git
+    notes: Optional operational hints.

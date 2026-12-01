@@ -1,0 +1,7 @@
+interface:
+  display_name: "Directory Locator"
+  short_description: "定位自研或第三方项目并选择默认目录"
+  default_prompt: "Use $directory-locator to find a project under first-party or third-party, or choose the configured first-party root for a new repository."
+
+policy:
+  allow_implicit_invocation: true

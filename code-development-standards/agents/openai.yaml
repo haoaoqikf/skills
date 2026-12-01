@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码开发与审查"
+  short_description: "统一代码开发规范与交付前强制审查，输出验证、影响、风险和质量评分。"
+  default_prompt: "使用 $code-development-standards 进行代码实现、修复、重构或独立审查，遵循开发规范，完成必要验证和交付前强制审查，并输出主要发现、验证结果、逻辑影响、性能影响、遗留风险和百分制质量评分。"

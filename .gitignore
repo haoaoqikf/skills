@@ -1,0 +1,10 @@
+# 真实项目和主机清单仅保存在本机，同目录的示例随仓库发布。
+/directory-locator/references/projects.yaml
+/ssh-operations/references/servers.md
+
+# TTS 本地数据、音频和包含朗读文本的对齐结果。
+.tts/
+*.wav
+*.mp3
+*.words.json
+words.json

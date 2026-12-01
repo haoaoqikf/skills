@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Self Updater"
+  short_description: "同步维护 Codex、Claude Code 和 DSH 的个人全局技能"
+  default_prompt: "Use $skill-self-updater to apply and verify this personal skill change across Codex, Claude Code, and DSH."
+
+policy:
+  allow_implicit_invocation: true
