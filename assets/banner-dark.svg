@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="skills — reusable agent skills for Codex, Claude Code and DSH" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect x="1" y="1" width="998" height="278" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M15 1h970a14 14 0 0 1 14 14v28H1V15A14 14 0 0 1 15 1z" fill="#161b22"/>
+  <line x1="1" y1="43" x2="999" y2="43" stroke="#30363d" stroke-width="1"/>
+  <circle cx="26" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="70" cy="22" r="6" fill="#27c93f"/>
+  <text x="94" y="27" font-size="13" fill="#8b949e">skills — reusable agent skills</text>
+
+  <text x="32" y="80" font-size="15" fill="#3fb950">$</text>
+  <text x="52" y="80" font-size="15" fill="#e6edf3">ls skills/</text>
+  <rect x="150" y="66" width="9" height="17" fill="#e6edf3" opacity="0.85"/>
+
+  <text x="32" y="116" font-size="15" fill="#58a6ff">code-development-standards</text>
+  <text x="32" y="144" font-size="15" fill="#58a6ff">directory-locator</text>
+  <text x="32" y="172" font-size="15" fill="#58a6ff">grilling</text>
+
+  <text x="392" y="116" font-size="15" fill="#58a6ff">project-documentation-management</text>
+  <text x="392" y="144" font-size="15" fill="#58a6ff">skill-self-updater</text>
+  <text x="392" y="172" font-size="15" fill="#58a6ff">software-testing</text>
+
+  <text x="752" y="116" font-size="15" fill="#58a6ff">ssh-operations</text>
+  <text x="752" y="144" font-size="15" fill="#58a6ff">tts</text>
+
+  <text x="32" y="222" font-size="15" fill="#8b949e"># 8 skills · Codex · Claude Code · DSH · MIT License</text>
+</svg>
