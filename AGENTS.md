@@ -14,3 +14,4 @@
 1. 按路径将本次新增或修改的公开文件加入 Git。运行 `git diff --cached --name-status` 核对文件清单，再用 `git diff --cached` 阅读实际内容，特别检查示例、报错信息和测试数据中的标识符。
 2. 新增或调整私有配置时，用 `git check-ignore -v -- <私有文件路径>` 验证忽略规则，再用 `git ls-files -- <私有文件路径>` 确认结果为空。若发现误暂存，先用 `git restore --staged -- <路径>` 撤回暂存并保留本机文件；若隐私内容已进入提交历史，先停止推送，告知用户受影响的位置，避免在反馈中复述敏感值。
 3. 创建提交前，用 `git var GIT_AUTHOR_IDENT` 和 `git var GIT_COMMITTER_IDENT` 在本机核对两处身份均为本仓库的公开化名和隐私邮箱。制作发布包时从已审查的提交运行 `git archive`。
+4. 每轮完成仓库修改并通过相应验证后，自动执行 `git commit`，提交范围限于本轮任务的改动。
