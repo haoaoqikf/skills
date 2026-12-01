@@ -4,15 +4,18 @@
 
 | 技能 | 适用任务 |
 | --- | --- |
-| [code-development-standards](code-development-standards/SKILL.md) | 代码实现、审查与交付前验证 |
+| [code-development-standards](code-development-standards/SKILL.md) | 代码实现、工程检查和交付审查 |
 | [directory-locator](directory-locator/SKILL.md) | 按名称或别名定位本机项目，并选择新仓库的目录 |
 | [grilling](grilling/SKILL.md) | 通过逐轮提问梳理计划、假设和待定决策 |
 | [project-documentation-management](project-documentation-management/SKILL.md) | 编写与维护项目 README、架构文档和 AGENTS.md |
 | [skill-self-updater](skill-self-updater/SKILL.md) | 创建、更新或同步三个工具中的个人技能 |
+| [software-testing](software-testing/SKILL.md) | 制定、实现与执行软件测试，验证关键业务链路 |
 | [ssh-operations](ssh-operations/SKILL.md) | 通过本机 OpenSSH 操作已指定的服务器 |
 | [tts](tts/README.md) | 用在线或本地后端朗读文本、克隆已获授权的音色 |
 
 ## 安装单个技能
+
+安装 `code-development-standards` 时，将 `software-testing` 一并安装到同一个技能根目录，供开发技能引用。只做测试规划或验收时，可以单独安装 `software-testing`。
 
 用 Git 克隆本仓库，在克隆目录的根部打开 PowerShell。下例把 `directory-locator` 安装到 Claude Code，只提取当前提交中的该技能。已有同名安装时脚本会停止，便于保留本机配置。按需修改前两行。
 

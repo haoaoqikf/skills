@@ -1,0 +1,4 @@
+interface:
+  display_name: "软件测试"
+  short_description: "制定并执行软件测试，用可复跑的业务断言核对结果和覆盖范围"
+  default_prompt: "使用 $software-testing 为本次改动设计并运行相关测试，报告业务预期、实测结果和复跑方式。"

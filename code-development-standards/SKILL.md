@@ -48,12 +48,11 @@ Use this skill to keep development work modular, reviewable, maintainable, and v
 - Before committing, inspect the staging area and unstage any unauthorized binary changes while preserving the local files.
 - Do not retroactively delete already tracked binary files; subsequent updates to them still require explicit authorization.
 
-## Performance and Required Verification
+## Performance and Engineering Checks
 
 - During design, implementation, and review, assess algorithmic complexity, repeated work, unnecessary I/O, blocking calls, memory use, and scalability.
-- Define measurable performance targets for critical paths and validate them with benchmarks or load tests. Base optimizations on evidence, prevent regressions, and avoid unsupported premature optimization.
-- After changing code, run the applicable compilation, type check, or build and the relevant unit tests.
-- If required verification cannot run, report the reason, affected scope, and remaining risk explicitly.
+- Define measurable performance targets for affected critical paths. Base optimizations on evidence.
+- Run the applicable compilation, type check, and build. Use [software-testing](../software-testing/SKILL.md) to choose and run tests for the affected behavior, including performance measurement when applicable. Follow the project's own test requirements and report missing coverage if the skill is unavailable.
 
 ## Completion Review
 
@@ -68,7 +67,7 @@ Review at least:
 - Logic: incorrect branches, edge cases, null or empty values, concurrency hazards, error handling, and contract mismatches.
 - Impact: compatibility risks, data migration effects, API or schema changes, user-visible behavior changes, documentation updates, and operational risks.
 - Reuse: for substantial features, whether external components were researched and evaluated before custom implementation, and whether the adopted dependency was justified.
-- Verification: applicable compilation, type checks, builds, unit tests, and critical-path performance checks.
+- Verification: engineering check results and test evidence relevant to the change.
 - Git staging: no unauthorized binary additions or updates; unstage unauthorized binary changes while preserving local files before committing.
 - Maintainability: cohesion, coupling, modularity, naming, authoritative sources, dead code, duplication, comments, logs, documentation, and fit with existing project patterns.
 
@@ -77,7 +76,7 @@ Review at least:
 Every review must end with a summary that includes at least:
 
 - **Key findings**: issues, conclusions, and required fixes in order of importance.
-- **Verification results**: compilation, type checks, builds, unit tests, or performance verification performed and their outcomes.
+- **Verification results**: outcomes of engineering checks and the test conclusions used for this review.
 - **Logic impact**: effects on business behavior, branch conditions, edge cases, error handling, concurrency, or contract changes.
 - **Performance impact**: changes or risks in algorithmic complexity, computation and I/O, blocking calls, memory usage, and scalability.
 - **Remaining risks**: unresolved issues, uncovered scenarios, and verification that could not be run.
@@ -108,6 +107,5 @@ Base the score on the actual review and state the main reasons for deductions. D
 - Keeping dead or commented-out code just in case.
 - Changing behavior without updating its authoritative documentation or preserving reusable knowledge.
 - Optimizing without measurements, or allowing critical-path performance to regress without detection.
-- Claiming completion without running required build and unit-test verification or reporting why it could not run.
 - Reporting a quality score without explaining the concrete risks behind it.
 - Reviewing style while skipping performance, logic, and impact analysis.
