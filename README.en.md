@@ -42,7 +42,7 @@
 | Skill | What it does | Use it when |
 | --- | --- | --- |
 | [`grilling`](grilling/SKILL.md) | Relentless round-by-round questioning along a design tree, surfacing assumptions and open decisions | You want a plan stress-tested before building |
-| [`project-documentation-management`](project-documentation-management/SKILL.md) | Defines the role, format, location and boundaries of README, ARCHITECTURE and AGENTS docs | Creating, cleaning up or syncing core project docs |
+| [`project-documentation-management`](project-documentation-management/SKILL.md) | Defines the role, format, location and boundaries of README, ARCHITECTURE and AGENTS docs, keeping architecture docs minimal but complete | Creating, cleaning up or syncing core project docs |
 | [`skill-self-updater`](skill-self-updater/SKILL.md) | Creates, updates, renames and syncs personal skills across all three tools, and decides whether a rule belongs in a skill | Adding rules, improving skills, or syncing across tools |
 
 ### Environment and media
