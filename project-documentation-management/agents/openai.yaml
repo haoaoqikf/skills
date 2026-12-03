@@ -1,4 +1,4 @@
 interface:
   display_name: "项目文档管理"
-  short_description: "创建、整理与审查项目核心文档，统一职能、格式、位置和索引关系。"
-  default_prompt: "使用 $project-documentation-management 创建、整理或审查项目的核心文档，并验证其职责、格式、位置、链接和内容一致性。"
+  short_description: "创建、整理与审查项目核心文档（含前端规范），统一职能、格式、位置和索引关系。"
+  default_prompt: "使用 $project-documentation-management 创建、整理或审查项目的核心文档（包括适用的 FRONTEND.md），并验证其职责、格式、位置、链接和内容一致性。"
