@@ -42,7 +42,7 @@
 | 技能 | 做什么 | 触发场景 |
 | --- | --- | --- |
 | [`grilling`](grilling/SKILL.md) | 用设计树逐轮追问，把计划中的假设和待定决策挖出来 | 动手前想透方案，或想压力测试某个决定 |
-| [`project-documentation-management`](project-documentation-management/SKILL.md) | 明确 README、ARCHITECTURE、AGENTS 的职能、格式、位置和维护边界；架构文档追求最小而完整的全局认知 | 新建、整理或同步项目核心文档 |
+| [`project-documentation-management`](project-documentation-management/SKILL.md) | 明确 README、ARCHITECTURE、PLANS、AGENTS 的职能、格式、位置和维护边界；架构文档追求最小而完整的全局认知 | 新建、整理或同步项目核心文档 |
 | [`skill-self-updater`](skill-self-updater/SKILL.md) | 创建、更新、重命名、同步三个工具中的个人技能，并判断规则该不该写进技能 | 新增规则、改进技能或跨工具同步 |
 
 ### 环境与媒体
